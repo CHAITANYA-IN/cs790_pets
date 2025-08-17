@@ -1,6 +1,8 @@
 # PETS Assignments
 
-Please go through reports in each directory linked here.
+[Consolidated report](./report.pdf)
+
+For more details, please go through reports in each directory linked here.
 
 [Three VMs with networking setup](./pfil_kmod/vm-setup.pdf)
 
