@@ -1,0 +1,2 @@
+kldunload icmp_block
+kldstat
